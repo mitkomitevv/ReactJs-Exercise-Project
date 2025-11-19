@@ -26,6 +26,8 @@
     display: flex;
     flex-wrap: wrap; 
     text-align: left;
+    overflow-wrap: break-word;
+    word-break: break-word;
 }
 
 
@@ -85,7 +87,6 @@
 
 #game-details .summary-section {
     width: 60%;
-    padding-left: 2vw;
     box-sizing: border-box;
 }
 
@@ -99,6 +100,7 @@
 #game-details .text-summary {
     font-size: 1.2vw;
     line-height: 1.6;
+    padding-right: 50px;
 }
 
 

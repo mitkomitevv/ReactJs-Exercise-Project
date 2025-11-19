@@ -28,6 +28,7 @@ footer .center-text {
 }
 
 footer {
+    position: fixed;
     margin-top: 50px;
     padding: 10px 0;
     background-color: #333; 
